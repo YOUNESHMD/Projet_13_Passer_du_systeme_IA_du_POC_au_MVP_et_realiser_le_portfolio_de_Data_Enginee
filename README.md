@@ -9,8 +9,9 @@ Projet de fin de parcours Data Engineer OpenClassrooms consacré au cadrage tech
 
 ## Documents du projet
 
-- docs/Hamdani_Younes_1_rapport_gestion_projet_122026.pdf
-- docs/Hamdani_Younes_2_support_presentation_122026.pptx
+- [Rapport de gestion de projet](docs/Hamdani_Younes_1_rapport_gestion_projet_122026.pdf)
+- [Présentation du projet](docs/Hamdani_Younes_2_support_presentation_122026.pptx)
+
 
 - assets/P13_architecture_cloud.png
 - assets/P13_architecture_logique.png
